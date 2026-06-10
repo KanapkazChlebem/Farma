@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div id="godzina">12:00</div>
+        <div id="portfel">20 $</div>
+    </nav>
+    <main>
+        <section id="farma">
+            <div id="dzialka">
+                <table id="pole1">
+                    <tr>
+                        <td>P</td>
+                        <td>P</td>
+                        <td>P</td>
+                    </tr>
+                    <tr>
+                        <td>P</td>
+                        <td>P</td>
+                        <td>P</td>
+                    </tr>
+                    <tr>
+                        <td>P</td>
+                        <td>P</td>
+                        <td>P</td>
+                    </tr>
+                    <tr>
+                        <td>P</td>
+                        <td>P</td>
+                        <td>P</td>
+                    </tr>
+                    <tr>
+                        <td>P</td>
+                        <td>P</td>
+                        <td>P</td>
+                    </tr>
+                </table>
+
+                <div id="sciezka">sciezka</div>
+                <table id="pole2" onclick="KupPole()">
+                    <td>1000$</td>
+                </table>
+            </div>
+            <div id="narzedzia">
+                <div id="nasiona" onclick="WybierzNarzędzie(0);">nasiona</div>
+                <div id="konewka" onclick="WybierzNarzędzie(1);">Konewka</div>
+                <div id="nawoz" onclick="WybierzNarzędzie(2);">nawóz</div>
+                <div id="lopata" onclick="WybierzNarzędzie(3);">Łopata</div>
+            </div>
+        </section>
+        <section id="plecak">
+            <table>
+                <tr>
+                    <th>Ilość</th>
+                    <th>Nazwa</th>
+                    <th>Cena</th>
+                    <th>Sprzedaj</th>
+                </tr>
+            </table>
+        </section>
+        <section id="sklep">
+            <div id="daszek">
+                <div id="czas_odswiezenia">3:59</div>
+            </div>
+            <div id="budynek">
+                <table id="artykuly">
+                    <tr>
+                        <th>Nazwa</th>
+                        <th>Cena</th>
+                        <th>Kup</th>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

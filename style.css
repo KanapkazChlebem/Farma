@@ -1,0 +1,44 @@
+#godzina{
+    float: left;
+}
+#portfel{
+    float: right;
+}
+div{
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: -1px;
+    margin-left: -1px;
+}
+#dzialka{
+    clear: both;
+    display: grid;
+    grid-template-columns: 3fr 1fr 3fr;
+}
+td, th{
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+}
+table{
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+#narzedzia{
+    display: flex;
+    justify-content: space-around;
+}
+#farma, #plecak{
+    margin-bottom: 10px;
+}
+#czas_odswiezenia{
+    width: fit-content;
+    margin: 0 auto;
+}
+#daszek{
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+#artykuly{
+    width: 100%;
+}
